@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>netstandard2.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<LangVersion>latest</LangVersion>
+		<!-- NuGet Package Metadata -->
+		<PackageId>ID3Handler</PackageId>
+		<Version>1.0.0</Version>
+		<Authors>Walter M. Soto</Authors>
+		<Description>A fully-featured .NET library for reading and writing ID3 tags in MP3 files. Supports ID3v1, ID3v1.1, ID3v2.2, ID3v2.3, and ID3v2.4.</Description>
+		<PackageTags>id3;mp3;tags;metadata;audio;music</PackageTags>
+		<RepositoryUrl>https://github.com/waltersoto/ID3Handler</RepositoryUrl>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<PackageProjectUrl>https://github.com/waltersoto/ID3Handler</PackageProjectUrl>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+	</PropertyGroup>
+	<ItemGroup>
+	  <None Include="..\README.md">
+	    <Pack>True</Pack>
+	    <PackagePath>\</PackagePath>
+	  </None>
+	</ItemGroup>
+</Project>
